@@ -1,0 +1,39 @@
+{
+  "produtos": [
+    {
+      "nome": "Cafe",
+      "id": 2,
+      "preco": 11.99,
+      "categoria": "Soluvel",
+      "estoque": 0
+    },
+    {
+      "nome": "Manteiga",
+      "id": 3,
+      "preco": 12.99,
+      "categoria": "Complemento",
+      "estoque": 1
+    },
+    {
+      "nome": "Banana",
+      "id": 4,
+      "preco": 13.99,
+      "categoria": "Fruta",
+      "estoque": 2
+    },
+    {
+      "nome": "Whey",
+      "id": 5,
+      "preco": 14.99,
+      "categoria": "Suplemento",
+      "estoque": 0
+    },
+    {
+      "nome": "Bernardo",
+      "id": 46,
+      "preco": 4.5,
+      "categoria": "Alimento",
+      "estoque": 15
+    }
+  ]
+}
